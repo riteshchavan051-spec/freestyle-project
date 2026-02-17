@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="AutomationExerciseSuite">
+    <test name="RegressionTest">
+        <classes>
+            <class name="com.automationexercise.tests.WorkingSignupRegistrationTest"/>
+        </classes>
+    </test>
+</suite>
